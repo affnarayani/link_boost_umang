@@ -421,7 +421,10 @@
     },
     {
         "name": "Adv. Sumit Kr Gupta",
-        "profile_link": "https://www.linkedin.com/in/adv-sumit-kr-gupta-b6320a219/"
+        "profile_link": "https://www.linkedin.com/in/adv-sumit-kr-gupta-b6320a219/",
+        "sent": true,
+        "timestamp": "2026-12-28 14:57:23",
+        "withdrawn": false
     },
     {
         "name": "Anshu Priya",
