@@ -209,6 +209,10 @@ def run() -> None:
         custom_random_wait(4, 8)
 
         # 4. Non-commentable post states
+        if LINKEDIN_UI.is_visible(page, "post_not_found_heading"):
+            _mark_post_handled(target_url, status_data, "'Post not found' heading found - post removed")
+            return
+
         if LINKEDIN_UI.is_visible(page, "post_unavailable_link"):
             _mark_post_handled(target_url, status_data, "'This post cannot be displayed' found")
             return
