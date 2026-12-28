@@ -1,8 +1,7 @@
 """Centralised locator management.
 
 Locators are declared once in ``locators/<platform>_locators.txt`` and never
-written inline in Python. Each line is a literal Playwright expression, so the
-registry never needs to learn how a locator is expressed::
+written inline in Python. Each line is a literal Playwright expression::
 
     key_name = page.get_by_role("button", name="Me", exact=True) :: Me account button
 
@@ -16,12 +15,8 @@ Rules:
   :class:`LocatorFileError`.
 * A key may declare MORE THAN ONE expression on consecutive lines. The first
   line is the *primary*; subsequent lines for the same key are ordered
-  *fallbacks* tried only when the primary (and earlier fallbacks) fail. This is
-  the format used by the self-healing flow, which appends a suggested locator as
-  a new fallback line under an existing key instead of chaining ``.or_(...)``.
-* Everything after ``::`` is the natural-language description handed to Gemini
-  Vision when the expression matches nothing. Only the primary line needs a
-  description; fallback lines may omit it (the primary's description is used).
+  *fallbacks* tried only when the primary (and earlier fallbacks) fail.
+* Everything after ``::`` is a natural-language description of the element.
 * Expressions are validated against a small AST whitelist before evaluation and
   compiled code objects are cached per expression string.
 """
@@ -277,11 +272,9 @@ class LocatorRegistry:
 # Platform registries
 # --------------------------------------------------------------------------
 LINKEDIN = LocatorRegistry(config.LINKEDIN_LOCATORS_FILE, "linkedin")
-CHATGPT = LocatorRegistry(config.CHATGPT_LOCATORS_FILE, "chatgpt")
 
 REGISTRIES: Dict[str, LocatorRegistry] = {
     "linkedin": LINKEDIN,
-    "chatgpt": CHATGPT,
 }
 
 

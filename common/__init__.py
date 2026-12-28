@@ -1,31 +1,28 @@
-"""Shared building blocks for the LinkedIn and ChatGPT automation suite.
+"""Shared building blocks for the LinkedIn automation suite.
 
 Submodules:
     config            Paths, URLs, environment tunables
     locator_registry  KEY=selector locator files and the parser
-    vision_fallback   Gemini Vision element location and interaction
     browser           Randomised waits, screenshot upload, JSON helpers
     cookies           PBKDF2/AES-GCM cookie encryption and session loading
-    chatgpt           ChatGPT session bootstrap shared by three scripts
-    interact          DOM-first interaction with automatic vision fallback
+    gemini            Gemini 3.5 flash lite text generation client
+    interact          DOM-first interaction layer
 """
 
 from common import (
     browser,
-    chatgpt,
     config,
     cookies,
+    gemini,
     interact,
     locator_registry,
-    vision_fallback,
 )
 
 __all__ = [
     "browser",
-    "chatgpt",
     "config",
     "cookies",
+    "gemini",
     "interact",
     "locator_registry",
-    "vision_fallback",
 ]

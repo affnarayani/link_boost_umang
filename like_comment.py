@@ -126,7 +126,7 @@ def focus_and_click_comment_box(page: Page, timeout_ms: int = 15_000) -> bool:
         print("[SUCCESS] Comment box located and focused.", flush=True)
         return True
 
-    print("[ERROR] Comment box could not be located via DOM or vision.", flush=True)
+    print("[ERROR] Comment box could not be located via DOM.", flush=True)
     return False
 
 
@@ -263,7 +263,7 @@ def run() -> None:
 
         custom_random_wait(1, 2)
 
-        # 7. Submit via DOM locator (primary → fallbacks → vision), then keyboard fallback
+        # 7. Submit the comment via DOM locator, then keyboard fallback
         print("[STEP] Submitting the comment via DOM locator...", flush=True)
         submitted = LINKEDIN_UI.click(page, "post_comment_button", required=False)
         if submitted:

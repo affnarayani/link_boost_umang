@@ -2,8 +2,7 @@
 
 Establishes an authenticated Playwright context, preferring a stored ``li_at``
 cookie and falling back to email/password credentials. Every locator is
-resolved through the shared registry so the Gemini Vision fallback applies to
-the login flow as well.
+resolved through the shared DOM registry.
 """
 
 from __future__ import annotations
