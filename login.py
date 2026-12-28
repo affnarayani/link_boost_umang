@@ -60,11 +60,12 @@ def login_and_get_context(is_headless: bool = config.HEADLESS):
     context = browser.new_context(no_viewport=config.NO_VIEWPORT, user_agent=config.USER_AGENT)
     context.set_default_navigation_timeout(60000)
     page = context.new_page()
+    page.set_default_navigation_timeout(60000)
 
     # 1. Cookie-based session reuse
     cookie, expired = _read_session_cookie_from_disk()
     if cookie and not expired:
-        page.goto(config.LINKEDIN_BASE_URL)
+        page.goto(config.LINKEDIN_BASE_URL, timeout=60000)
         clean_cookie = {
             "name": config.SESSION_COOKIE_NAME,
             "value": cookie["value"],
@@ -77,7 +78,7 @@ def login_and_get_context(is_headless: bool = config.HEADLESS):
             clean_cookie["expires"] = float(cookie["expires"])
 
         context.add_cookies([clean_cookie])
-        page.goto(config.LINKEDIN_HOME_URL)
+        page.goto(config.LINKEDIN_HOME_URL, timeout=60000)
 
         if _verify_login(page, config.LOGIN_DOM_TIMEOUT_MS):
             print("[COOKIE] Login successful.", flush=True)
@@ -91,7 +92,7 @@ def login_and_get_context(is_headless: bool = config.HEADLESS):
     if not email or not password:
         raise RuntimeError("Missing EMAIL or PASSWORD in the environment/.env file")
 
-    page.goto(config.LINKEDIN_LOGIN_URL)
+    page.goto(config.LINKEDIN_LOGIN_URL, timeout=60000)
     LINKEDIN_UI.fill(page, "login_email_input", email)
     LINKEDIN_UI.fill(page, "login_password_input", password)
     LINKEDIN_UI.click(page, "login_sign_in_button")

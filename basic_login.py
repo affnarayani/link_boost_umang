@@ -42,7 +42,7 @@ def run(decrypt_key: str) -> None:
         page = context.new_page()
 
         print(f"[STEP] Opening LinkedIn feed: {config.LINKEDIN_HOME_URL}", flush=True)
-        page.goto(config.LINKEDIN_HOME_URL, wait_until="load")
+        page.goto(config.LINKEDIN_HOME_URL, wait_until="load", timeout=60000)
 
         print("[STEP] Verifying login status via the account menu...", flush=True)
         try:
