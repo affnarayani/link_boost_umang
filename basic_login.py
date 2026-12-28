@@ -35,6 +35,7 @@ def run(decrypt_key: str) -> None:
         )
 
         context = browser.new_context(no_viewport=True, user_agent=config.USER_AGENT)
+        context.set_default_navigation_timeout(60000)
         context.grant_permissions(["clipboard-read", "clipboard-write"])
         context.add_cookies(cookies)
 

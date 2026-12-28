@@ -58,6 +58,7 @@ def login_and_get_context(is_headless: bool = config.HEADLESS):
         args=config.BROWSER_LAUNCH_ARGS,
     )
     context = browser.new_context(no_viewport=config.NO_VIEWPORT, user_agent=config.USER_AGENT)
+    context.set_default_navigation_timeout(60000)
     page = context.new_page()
 
     # 1. Cookie-based session reuse
