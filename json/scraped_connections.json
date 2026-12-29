@@ -505,7 +505,10 @@
     },
     {
         "name": "TUSHAR SHRIDHAR",
-        "profile_link": "https://www.linkedin.com/in/tushar-shridhar-885453218/"
+        "profile_link": "https://www.linkedin.com/in/tushar-shridhar-885453218/",
+        "sent": true,
+        "timestamp": "2026-12-29 07:35:57",
+        "withdrawn": false
     },
     {
         "name": "Vishal Kumar Chauhan",
