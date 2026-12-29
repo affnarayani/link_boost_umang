@@ -3,24 +3,24 @@ name: 5A. Withdraw Connection
 on:
   workflow_dispatch:
   schedule:
-    - cron: '54 13 * * *'
-    - cron: '24 20 * * *'
-    - cron: '40 8 * * *'
-    - cron: '54 6 * * *'
-    - cron: '57 19 * * *'
-    - cron: '38 18 * * *'
-    - cron: '59 3 * * *'
-    - cron: '45 17 * * *'
-    - cron: '40 3 * * *'
-    - cron: '28 9 * * *'
-    - cron: '58 3 * * *'
-    - cron: '38 13 * * *'
-    - cron: '5 6 * * *'
-    - cron: '35 14 * * *'
-    - cron: '12 11 * * *'
-    - cron: '53 6 * * *'
-    - cron: '32 22 * * *'
-    - cron: '52 9 * * *'
+    - cron: '49 22 * * *'
+    - cron: '23 11 * * *'
+    - cron: '36 19 * * *'
+    - cron: '14 14 * * *'
+    - cron: '27 13 * * *'
+    - cron: '50 12 * * *'
+    - cron: '37 11 * * *'
+    - cron: '52 10 * * *'
+    - cron: '36 8 * * *'
+    - cron: '13 18 * * *'
+    - cron: '52 17 * * *'
+    - cron: '0 13 * * *'
+    - cron: '29 17 * * *'
+    - cron: '37 19 * * *'
+    - cron: '6 11 * * *'
+    - cron: '34 21 * * *'
+    - cron: '38 20 * * *'
+    - cron: '23 12 * * *'
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
@@ -43,38 +43,38 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
 
+      - name: Install and Start Cloudflare WARP (TUN Global Mode)
+        run: |
+          # 1. Add the repository and GPG key
+          curl -fsSL https://pkg.cloudflareclient.com/pubkey.gpg | sudo gpg --yes --dearmor --output /usr/share/keyrings/cloudflare-warp-archive-keyring.gpg
+          echo "deb [signed-by=/usr/share/keyrings/cloudflare-warp-archive-keyring.gpg] https://pkg.cloudflareclient.com/ $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/cloudflare-client.list
+
+          # 2. Install
+          sudo apt-get update && sudo apt-get install -y cloudflare-warp
+
+          # 3. Start Service
+          sudo systemctl start warp-svc
+          sleep 2
+
+          # 4. Register (New CLI Syntax compatible)
+          warp-cli --accept-tos registration new || warp-cli registration new
+
+          # 5. Switch the mode from PROXY to TUN (standard VPN)
+          # This routes all GitHub runner internet traffic through WARP
+          warp-cli --accept-tos mode warp || warp-cli mode warp
+
+          # 6. Connect
+          warp-cli --accept-tos connect || warp-cli connect
+          sleep 5
+
+          # 7. Verify that the whole system IP changed
+          curl https://cloudflare.com/cdn-cgi/trace
+
       - name: Install Dependencies
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
           playwright install chromium --with-deps
-
-      - name: Connect to NetBird
-        id: netbird
-        uses: ankurk91/netbird-action@v2
-        with:
-          setup-key: ${{ secrets.NETBIRD_SETUP_KEY }}
-          peer-name: gh-${{ github.run_id }}-${{ github.run_attempt }}
-          diagnostics: true
-          timeout: 120
-
-      - name: Check NetBird connection
-        run: |
-          echo "===== NETBIRD STATUS ====="
-          sudo netbird status
-
-          echo "===== NETBIRD NETWORKS ====="
-          sudo netbird networks ls
-
-          echo "===== DETAILED STATUS ====="
-          sudo netbird status -d
-
-      - name: Verify outgoing public IP (masked)
-        run: |
-          echo "===== CHECKING OUTGOING PUBLIC IP ====="
-          CURRENT_IP=$(curl -4 -fsS --connect-timeout 15 --max-time 30 https://api.ipify.org)
-          FIRST_OCTET="${CURRENT_IP%%.*}"
-          echo "Detected Public IP (first octet): $FIRST_OCTET"
 
       - name: Execute Automation Script
         env:
