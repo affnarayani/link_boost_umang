@@ -484,7 +484,10 @@
     },
     {
         "name": "Shifa Khan",
-        "profile_link": "https://www.linkedin.com/in/shifa-khan-32326422b/"
+        "profile_link": "https://www.linkedin.com/in/shifa-khan-32326422b/",
+        "sent": true,
+        "timestamp": "2026-12-29 03:50:33",
+        "withdrawn": false
     },
     {
         "name": "Abhisek tiwari",
