@@ -477,7 +477,10 @@
     },
     {
         "name": "Shalini Jha",
-        "profile_link": "https://www.linkedin.com/in/shalini-jha-323309354/"
+        "profile_link": "https://www.linkedin.com/in/shalini-jha-323309354/",
+        "sent": true,
+        "timestamp": "2026-12-29 03:41:36",
+        "withdrawn": false
     },
     {
         "name": "Shifa Khan",
