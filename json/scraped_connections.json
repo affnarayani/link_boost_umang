@@ -526,7 +526,10 @@
     },
     {
         "name": "Priti Kumari",
-        "profile_link": "https://www.linkedin.com/in/priti-kumari-5972b1363/"
+        "profile_link": "https://www.linkedin.com/in/priti-kumari-5972b1363/",
+        "sent": true,
+        "timestamp": "2026-12-29 19:06:22",
+        "withdrawn": false
     },
     {
         "name": "mithlesh kumar",
