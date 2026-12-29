@@ -463,7 +463,10 @@
     },
     {
         "name": "Swarna Yati",
-        "profile_link": "https://www.linkedin.com/in/swarna-yati/"
+        "profile_link": "https://www.linkedin.com/in/swarna-yati/",
+        "sent": true,
+        "timestamp": "2026-12-29 03:18:13",
+        "withdrawn": false
     },
     {
         "name": "Advocate Dipti Kumari",
