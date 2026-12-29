@@ -519,7 +519,10 @@
     },
     {
         "name": "Dharmsen Thakur",
-        "profile_link": "https://www.linkedin.com/in/dharmsen-thakur-8496151ba/"
+        "profile_link": "https://www.linkedin.com/in/dharmsen-thakur-8496151ba/",
+        "sent": true,
+        "timestamp": "2026-12-29 17:59:19",
+        "withdrawn": false
     },
     {
         "name": "Priti Kumari",
