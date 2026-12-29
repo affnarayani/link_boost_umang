@@ -498,7 +498,10 @@
     },
     {
         "name": "Abu Iquyan",
-        "profile_link": "https://www.linkedin.com/in/abu-iquyan-25a67426a/"
+        "profile_link": "https://www.linkedin.com/in/abu-iquyan-25a67426a/",
+        "sent": true,
+        "timestamp": "2026-12-29 07:01:11",
+        "withdrawn": false
     },
     {
         "name": "TUSHAR SHRIDHAR",
