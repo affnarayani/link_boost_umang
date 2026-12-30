@@ -645,7 +645,10 @@
     },
     {
         "name": "Harsh Vardhan",
-        "profile_link": "https://www.linkedin.com/in/harsh-vardhan-7a6164219/"
+        "profile_link": "https://www.linkedin.com/in/harsh-vardhan-7a6164219/",
+        "sent": true,
+        "timestamp": "2026-12-30 14:42:03",
+        "withdrawn": false
     },
     {
         "name": "Saurabh Singh",
