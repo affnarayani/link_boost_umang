@@ -575,7 +575,10 @@
     },
     {
         "name": "chaitanya Swaroop",
-        "profile_link": "https://www.linkedin.com/in/chaitanya-swaroop-3678b321b/"
+        "profile_link": "https://www.linkedin.com/in/chaitanya-swaroop-3678b321b/",
+        "sent": true,
+        "timestamp": "2026-12-30 01:01:30",
+        "withdrawn": false
     },
     {
         "name": "Sakshi Singh",
