@@ -638,7 +638,10 @@
     },
     {
         "name": "Ajit Jha",
-        "profile_link": "https://www.linkedin.com/in/ajit-jha-395b18400/"
+        "profile_link": "https://www.linkedin.com/in/ajit-jha-395b18400/",
+        "sent": true,
+        "timestamp": "2026-12-30 14:37:33",
+        "withdrawn": false
     },
     {
         "name": "Harsh Vardhan",
