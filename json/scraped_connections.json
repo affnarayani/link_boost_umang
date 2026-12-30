@@ -596,7 +596,10 @@
     },
     {
         "name": "Anmol Ratan",
-        "profile_link": "https://www.linkedin.com/in/anmol-ratan-41164a30a/"
+        "profile_link": "https://www.linkedin.com/in/anmol-ratan-41164a30a/",
+        "sent": true,
+        "timestamp": "2026-12-30 01:40:46",
+        "withdrawn": false
     },
     {
         "name": "Suraj Kumar",
