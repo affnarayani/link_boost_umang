@@ -666,7 +666,10 @@
     },
     {
         "name": "Raj Vardhan Singh",
-        "profile_link": "https://www.linkedin.com/in/raj-vardhan-singh-69a3381aa/"
+        "profile_link": "https://www.linkedin.com/in/raj-vardhan-singh-69a3381aa/",
+        "sent": true,
+        "timestamp": "2026-12-30 16:29:58",
+        "withdrawn": false
     },
     {
         "name": "Advocate Parvind Kumar",
