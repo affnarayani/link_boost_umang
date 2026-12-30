@@ -659,7 +659,10 @@
     },
     {
         "name": "ARYA AISHWARYA",
-        "profile_link": "https://www.linkedin.com/in/arya-aishwarya-a22070384/"
+        "profile_link": "https://www.linkedin.com/in/arya-aishwarya-a22070384/",
+        "sent": true,
+        "timestamp": "2026-12-30 15:22:12",
+        "withdrawn": false
     },
     {
         "name": "Raj Vardhan Singh",
