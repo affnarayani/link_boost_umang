@@ -631,7 +631,10 @@
     },
     {
         "name": "Ashish Sharma",
-        "profile_link": "https://www.linkedin.com/in/ashish-sharma-0b60b724b/"
+        "profile_link": "https://www.linkedin.com/in/ashish-sharma-0b60b724b/",
+        "sent": true,
+        "timestamp": "2026-12-30 13:02:27",
+        "withdrawn": false
     },
     {
         "name": "Ajit Jha",
