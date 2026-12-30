@@ -715,7 +715,10 @@
     },
     {
         "name": "Anuj Shrivastav",
-        "profile_link": "https://www.linkedin.com/in/anuj-shrivastav-83a897200/"
+        "profile_link": "https://www.linkedin.com/in/anuj-shrivastav-83a897200/",
+        "sent": true,
+        "timestamp": "2026-12-30 21:42:48",
+        "withdrawn": false
     },
     {
         "name": "Saurav Kumar",
