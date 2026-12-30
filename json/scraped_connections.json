@@ -589,7 +589,10 @@
     },
     {
         "name": "Pratima Yaduvanshi",
-        "profile_link": "https://www.linkedin.com/in/pratima-yaduvanshi-411425389/"
+        "profile_link": "https://www.linkedin.com/in/pratima-yaduvanshi-411425389/",
+        "sent": true,
+        "timestamp": "2026-12-30 01:20:31",
+        "withdrawn": false
     },
     {
         "name": "Anmol Ratan",
