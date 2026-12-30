@@ -610,7 +610,10 @@
     },
     {
         "name": "Advocate Krishna chandra",
-        "profile_link": "https://www.linkedin.com/in/advocate-krishna-chandra-08015820b/"
+        "profile_link": "https://www.linkedin.com/in/advocate-krishna-chandra-08015820b/",
+        "sent": true,
+        "timestamp": "2026-12-30 01:53:31",
+        "withdrawn": false
     },
     {
         "name": "Advocate Kaustubh Sahay",
