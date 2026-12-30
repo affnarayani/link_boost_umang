@@ -680,7 +680,10 @@
     },
     {
         "name": "Shyamli Singh",
-        "profile_link": "https://www.linkedin.com/in/shyamli-singh-a7154736b/"
+        "profile_link": "https://www.linkedin.com/in/shyamli-singh-a7154736b/",
+        "sent": true,
+        "timestamp": "2026-12-30 18:08:43",
+        "withdrawn": false
     },
     {
         "name": "Ansh Prasad",
