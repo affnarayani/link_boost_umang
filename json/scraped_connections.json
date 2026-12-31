@@ -820,7 +820,10 @@
     },
     {
         "name": "Simran Bhargav",
-        "profile_link": "https://www.linkedin.com/in/simran-bhargav-a5773a200/"
+        "profile_link": "https://www.linkedin.com/in/simran-bhargav-a5773a200/",
+        "sent": true,
+        "timestamp": "2026-12-31 21:00:36",
+        "withdrawn": false
     },
     {
         "name": "Vivek Mishra",
