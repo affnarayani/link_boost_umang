@@ -834,7 +834,10 @@
     },
     {
         "name": "Rakesh Thakur",
-        "profile_link": "https://www.linkedin.com/in/rakesh-thakur-abb9293a7/"
+        "profile_link": "https://www.linkedin.com/in/rakesh-thakur-abb9293a7/",
+        "sent": true,
+        "timestamp": "2026-12-31 21:53:00",
+        "withdrawn": false
     },
     {
         "name": "PRIYA SHRIVASTAVA",
