@@ -827,7 +827,10 @@
     },
     {
         "name": "Vivek Mishra",
-        "profile_link": "https://www.linkedin.com/in/vivek-mishra-0a58a7255/"
+        "profile_link": "https://www.linkedin.com/in/vivek-mishra-0a58a7255/",
+        "sent": true,
+        "timestamp": "2026-12-31 21:29:17",
+        "withdrawn": false
     },
     {
         "name": "Rakesh Thakur",
