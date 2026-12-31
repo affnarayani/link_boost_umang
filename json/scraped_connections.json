@@ -806,7 +806,10 @@
     },
     {
         "name": "Rohit Singh",
-        "profile_link": "https://www.linkedin.com/in/rohit-singh-7983b0342/"
+        "profile_link": "https://www.linkedin.com/in/rohit-singh-7983b0342/",
+        "sent": true,
+        "timestamp": "2026-12-31 20:32:52",
+        "withdrawn": false
     },
     {
         "name": "Adv. Rajnish Kumar",
