@@ -813,7 +813,10 @@
     },
     {
         "name": "Adv. Rajnish Kumar",
-        "profile_link": "https://www.linkedin.com/in/adv-rajnish-kumar-620760336/"
+        "profile_link": "https://www.linkedin.com/in/adv-rajnish-kumar-620760336/",
+        "sent": true,
+        "timestamp": "2026-12-31 20:47:40",
+        "withdrawn": false
     },
     {
         "name": "Simran Bhargav",
