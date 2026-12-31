@@ -785,7 +785,10 @@
     },
     {
         "name": "Kumar Satyam",
-        "profile_link": "https://www.linkedin.com/in/kumar-satyam-634a23200/"
+        "profile_link": "https://www.linkedin.com/in/kumar-satyam-634a23200/",
+        "sent": true,
+        "timestamp": "2026-12-31 18:01:56",
+        "withdrawn": false
     },
     {
         "name": "Ishaan Raj",
