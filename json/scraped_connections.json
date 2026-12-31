@@ -771,7 +771,10 @@
     },
     {
         "name": "Aditya Kumar",
-        "profile_link": "https://www.linkedin.com/in/aditya-kumar-1a2a13365/"
+        "profile_link": "https://www.linkedin.com/in/aditya-kumar-1a2a13365/",
+        "sent": true,
+        "timestamp": "2026-12-31 16:04:53",
+        "withdrawn": false
     },
     {
         "name": "Tetara Kumari",
