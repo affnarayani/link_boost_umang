@@ -778,7 +778,10 @@
     },
     {
         "name": "Tetara Kumari",
-        "profile_link": "https://www.linkedin.com/in/tetara-kumari-a42270228/"
+        "profile_link": "https://www.linkedin.com/in/tetara-kumari-a42270228/",
+        "sent": true,
+        "timestamp": "2026-12-31 17:24:57",
+        "withdrawn": false
     },
     {
         "name": "Kumar Satyam",
