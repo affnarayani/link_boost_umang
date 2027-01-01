@@ -855,7 +855,10 @@
     },
     {
         "name": "Aman Kumar",
-        "profile_link": "https://www.linkedin.com/in/aman-kumar-6623a22b0/"
+        "profile_link": "https://www.linkedin.com/in/aman-kumar-6623a22b0/",
+        "sent": true,
+        "timestamp": "2027-01-01 14:53:02",
+        "withdrawn": false
     },
     {
         "name": "Pratima Mehta",
