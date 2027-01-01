@@ -897,7 +897,10 @@
     },
     {
         "name": "AKSHARA Sinha",
-        "profile_link": "https://www.linkedin.com/in/akshara-sinha-b60297218/"
+        "profile_link": "https://www.linkedin.com/in/akshara-sinha-b60297218/",
+        "sent": true,
+        "timestamp": "2027-01-01 21:17:53",
+        "withdrawn": false
     },
     {
         "name": "Adv Vikash Yadav",
