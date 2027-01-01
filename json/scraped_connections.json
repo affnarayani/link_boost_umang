@@ -862,7 +862,10 @@
     },
     {
         "name": "Pratima Mehta",
-        "profile_link": "https://www.linkedin.com/in/pratima-mehta-6b69a8385/"
+        "profile_link": "https://www.linkedin.com/in/pratima-mehta-6b69a8385/",
+        "sent": true,
+        "timestamp": "2027-01-01 15:28:50",
+        "withdrawn": false
     },
     {
         "name": "Adv Aakash Agrawal",
