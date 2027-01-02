@@ -981,7 +981,10 @@
     },
     {
         "name": "Abhinav Anand",
-        "profile_link": "https://www.linkedin.com/in/abhinav-anand-6185553a8/"
+        "profile_link": "https://www.linkedin.com/in/abhinav-anand-6185553a8/",
+        "sent": true,
+        "timestamp": "2027-01-02 16:40:17",
+        "withdrawn": false
     },
     {
         "name": "Adv Rashmi Sharma",
